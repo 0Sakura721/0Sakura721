@@ -2,8 +2,8 @@ name: Update GitHub Profile Stats
 
 on:
   schedule:
-    # Run every 5 minutes (UTC).
-    - cron: "*/5 * * * *"
+    # Run every 5 minutes, offset from the top of the hour to reduce queue delays.
+    - cron: "2-59/5 * * * *"
   workflow_dispatch:
 
 permissions:
